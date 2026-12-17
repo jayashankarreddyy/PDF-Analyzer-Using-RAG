@@ -1,7 +1,7 @@
-
 streamlit
 pymupdf
 sentence-transformers
 faiss-cpu
 ollama
+httpx
 numpy

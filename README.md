@@ -71,7 +71,23 @@ streamlit run app.py
 
 1. Push the repository to GitHub.
 2. In [Streamlit Community Cloud](https://share.streamlit.io/), create a new app pointing to `app.py`.
-3. Under **App settings → Secrets**, configure your remote Ollama server:
+3. Under **App settings → Secrets**, configure **either** a free hosted LLM API (recommended) **or** a remote Ollama server:
+
+**Option A — Groq (recommended, free Llama 3 API):**
+
+```toml
+GROQ_API_KEY = "gsk_..."
+GROQ_MODEL = "llama-3.1-8b-instant"
+```
+
+**Option B — Google Gemini:**
+
+```toml
+GEMINI_API_KEY = "AIza..."
+GEMINI_MODEL = "gemini-2.5-flash"
+```
+
+**Option C — Remote Ollama:**
 
 ```toml
 OLLAMA_HOST = "https://your-remote-ollama-url"
